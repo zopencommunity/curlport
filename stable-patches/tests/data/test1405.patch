@@ -1,8 +1,8 @@
 diff --git a/tests/data/test1405 b/tests/data/test1405
-index 611dbf7..526e86a 100644
+index 23690ec..33bcebe 100644
 --- a/tests/data/test1405
 +++ b/tests/data/test1405
-@@ -37,7 +37,7 @@ ftp
+@@ -35,7 +35,7 @@ ftp
  --libcurl for FTP with quote ops
  </name>
  <setenv>
@@ -11,7 +11,7 @@ index 611dbf7..526e86a 100644
  </setenv>
  <command>
  ftp://%HOSTIP:%FTPPORT/%TESTNUMBER -Q "NOOP 1" -Q "+NOOP 2" -Q "-NOOP 3" -Q "*FAIL" -Q "+*FAIL HARD" --libcurl %LOGDIR/test%TESTNUMBER.c
-@@ -77,6 +77,8 @@ $_ = '' if /CURLOPT_HTTP09_ALLOWED/
+@@ -73,6 +73,8 @@ $_ = '' if /CURLOPT_HTTP09_ALLOWED/
  $_ = '' if /CURLOPT_INTERLEAVEDATA/
  $_ = '' if /CURLOPT_SSLVERSION/
  $_ = '' if /CURLOPT_TIMEOUT_MS/

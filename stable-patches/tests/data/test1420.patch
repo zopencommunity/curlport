@@ -1,8 +1,8 @@
 diff --git a/tests/data/test1420 b/tests/data/test1420
-index cdf51cd..2538d03 100644
+index bf41eab..93dd9a1 100644
 --- a/tests/data/test1420
 +++ b/tests/data/test1420
-@@ -32,7 +32,7 @@ imap
+@@ -30,7 +30,7 @@ imap
  --libcurl for IMAP FETCH message
  </name>
  <setenv>
@@ -11,7 +11,7 @@ index cdf51cd..2538d03 100644
  </setenv>
  <command>
  'imap://%HOSTIP:%IMAPPORT/%TESTNUMBER/;MAILINDEX=1' -u user:secret --libcurl %LOGDIR/test%TESTNUMBER.c
-@@ -63,6 +63,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
+@@ -60,6 +60,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
  $_ = '' if /CURLOPT_INTERLEAVEDATA/
  $_ = '' if /CURLOPT_SSLVERSION/
  $_ = '' if /CURLOPT_TIMEOUT_MS/

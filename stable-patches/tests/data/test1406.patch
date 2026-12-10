@@ -1,8 +1,8 @@
 diff --git a/tests/data/test1406 b/tests/data/test1406
-index d7c4adc..0a651dc 100644
+index 9f3f447..e6b7a77 100644
 --- a/tests/data/test1406
 +++ b/tests/data/test1406
-@@ -25,7 +25,7 @@ smtp
+@@ -23,7 +23,7 @@ smtp
  --libcurl for SMTP
  </name>
  <setenv>
@@ -11,7 +11,7 @@ index d7c4adc..0a651dc 100644
  </setenv>
  <file name="%LOGDIR/test%TESTNUMBER.eml" crlf="yes">
  From: different
-@@ -71,6 +71,8 @@ $_ = '' if /CURLOPT_HTTP09_ALLOWED/
+@@ -68,6 +68,8 @@ $_ = '' if /CURLOPT_HTTP09_ALLOWED/
  $_ = '' if /CURLOPT_INTERLEAVEDATA/
  $_ = '' if /CURLOPT_SSLVERSION/
  $_ = '' if /CURLOPT_TIMEOUT_MS/

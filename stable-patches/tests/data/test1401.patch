@@ -1,8 +1,8 @@
 diff --git a/tests/data/test1401 b/tests/data/test1401
-index 74d1748..ef92eae 100644
+index 8ecc0b7..c6944d1 100644
 --- a/tests/data/test1401
 +++ b/tests/data/test1401
-@@ -40,7 +40,7 @@ cookies
+@@ -38,7 +38,7 @@ cookies
  --libcurl
  </features>
  <setenv>
@@ -11,7 +11,7 @@ index 74d1748..ef92eae 100644
  </setenv>
  <command>
  http://%HOSTIP:%HTTPPORT/we/want/%TESTNUMBER --libcurl %LOGDIR/test%TESTNUMBER.c --basic -u fake:user -H "X-Files: Mulder" -H "X-Men: cyclops, iceman" -A MyUA -b chocolate=chip --proto "=http,ftp,file"
-@@ -69,6 +69,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
+@@ -66,6 +66,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
  $_ = '' if /CURLOPT_INTERLEAVEDATA/
  $_ = '' if /CURLOPT_SSLVERSION/
  $_ = '' if /CURLOPT_TIMEOUT_MS/

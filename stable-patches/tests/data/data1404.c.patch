@@ -1,5 +1,5 @@
 diff --git a/tests/data/data1404.c b/tests/data/data1404.c
-index a09467f..8b05974 100644
+index 07107df..e5aaac5 100644
 --- a/tests/data/data1404.c
 +++ b/tests/data/data1404.c
 @@ -21,7 +21,6 @@ int main(int argc, char *argv[])

@@ -1,5 +1,5 @@
 diff --git a/src/tool_listhelp.c b/src/tool_listhelp.c
-index b6d3ddf..842f6de 100644
+index cbceef0..26c2248 100644
 --- a/src/tool_listhelp.c
 +++ b/src/tool_listhelp.c
 @@ -167,6 +167,9 @@ const struct helptxt helptext[] = {
@@ -12,7 +12,7 @@ index b6d3ddf..842f6de 100644
    { "    --dump-ca-embed",
      "Write the embedded CA bundle to standard output",
      CURLHELP_HTTP | CURLHELP_PROXY | CURLHELP_TLS },
-@@ -852,6 +855,9 @@ const struct helptxt helptext[] = {
+@@ -853,6 +856,9 @@ const struct helptxt helptext[] = {
    { "    --unix-socket <path>",
      "Connect through this Unix domain socket",
      CURLHELP_CONNECTION | CURLHELP_HTTP },

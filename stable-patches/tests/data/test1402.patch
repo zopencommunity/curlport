@@ -1,8 +1,8 @@
 diff --git a/tests/data/test1402 b/tests/data/test1402
-index 6dd6084..e525daf 100644
+index af961fc..c2de3f6 100644
 --- a/tests/data/test1402
 +++ b/tests/data/test1402
-@@ -33,7 +33,7 @@ http
+@@ -31,7 +31,7 @@ http
  --libcurl for simple POST
  </name>
  <setenv>
@@ -11,7 +11,7 @@ index 6dd6084..e525daf 100644
  </setenv>
  <command>
  http://%HOSTIP:%HTTPPORT/we/want/%TESTNUMBER --libcurl %LOGDIR/test%TESTNUMBER.c -d "foo=bar" -d "baz=quux"
-@@ -61,6 +61,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
+@@ -58,6 +58,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
  $_ = '' if /CURLOPT_INTERLEAVEDATA/
  $_ = '' if /CURLOPT_SSLVERSION/
  $_ = '' if /CURLOPT_TIMEOUT_MS/

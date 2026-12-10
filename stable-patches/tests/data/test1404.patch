@@ -1,8 +1,8 @@
 diff --git a/tests/data/test1404 b/tests/data/test1404
-index d1a1d52..2b60b77 100644
+index 5ad5fe9..bcb964b 100644
 --- a/tests/data/test1404
 +++ b/tests/data/test1404
-@@ -35,7 +35,7 @@ http
+@@ -33,7 +33,7 @@ http
  --libcurl plus -F with 3 files, one with explicit type and encoder
  </name>
  <setenv>
@@ -11,7 +11,7 @@ index d1a1d52..2b60b77 100644
  </setenv>
  <command>
  http://%HOSTIP:%HTTPPORT/we/want/%TESTNUMBER
-@@ -103,6 +103,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
+@@ -100,6 +100,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
  $_ = '' if /CURLOPT_INTERLEAVEDATA/
  $_ = '' if /CURLOPT_SSLVERSION/
  $_ = '' if /CURLOPT_TIMEOUT_MS/

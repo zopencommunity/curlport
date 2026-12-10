@@ -1,8 +1,8 @@
 diff --git a/tests/libtest/lib1565.c b/tests/libtest/lib1565.c
-index 825d88e..60a633a 100644
+index 02cec7b..16211d6 100644
 --- a/tests/libtest/lib1565.c
 +++ b/tests/libtest/lib1565.c
-@@ -92,7 +92,12 @@ static CURLcode test_lib1565(const char *URL)
+@@ -96,7 +96,12 @@ static CURLcode test_lib1565(const char *URL)
    CURL *started_curls[CONN_NUM];
    int started_num = 0;
    int finished_num = 0;
@@ -14,4 +14,4 @@ index 825d88e..60a633a 100644
 +#endif
    bool tid_valid = FALSE;
    struct CURLMsg *message;
- 
+   bool do_loop = TRUE;

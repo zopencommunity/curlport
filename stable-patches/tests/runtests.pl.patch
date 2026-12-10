@@ -1,8 +1,8 @@
 diff --git a/tests/runtests.pl b/tests/runtests.pl
-index 0d997f1..730da66 100755
+index e8d1035..e3a5167 100755
 --- a/tests/runtests.pl
 +++ b/tests/runtests.pl
-@@ -567,6 +567,9 @@ sub checksystemfeatures {
+@@ -559,6 +559,9 @@ sub checksystemfeatures {
                  $pwd = sys_native_current_path();
                  $feature{"win32"} = 1;
              }

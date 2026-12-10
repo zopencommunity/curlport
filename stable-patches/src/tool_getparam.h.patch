@@ -1,5 +1,5 @@
 diff --git a/src/tool_getparam.h b/src/tool_getparam.h
-index 92495a4..7579453 100644
+index 9533ac0..63005d4 100644
 --- a/src/tool_getparam.h
 +++ b/src/tool_getparam.h
 @@ -302,6 +302,8 @@ typedef enum {
