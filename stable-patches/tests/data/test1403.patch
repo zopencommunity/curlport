@@ -1,8 +1,8 @@
 diff --git a/tests/data/test1403 b/tests/data/test1403
-index 1438331..4e8cbd5 100644
+index 88871b2..f4a0a49 100644
 --- a/tests/data/test1403
 +++ b/tests/data/test1403
-@@ -33,7 +33,7 @@ http
+@@ -31,7 +31,7 @@ http
  --libcurl for GET with query
  </name>
  <setenv>
@@ -11,7 +11,7 @@ index 1438331..4e8cbd5 100644
  </setenv>
  <command>
  http://%HOSTIP:%HTTPPORT/we/want/%TESTNUMBER --libcurl %LOGDIR/test%TESTNUMBER.c -G -d "foo=bar" -d "baz=quux"
-@@ -58,6 +58,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
+@@ -55,6 +55,8 @@ $_ = '' if /CURLOPT_HTTP_VERSION/
  $_ = '' if /CURLOPT_INTERLEAVEDATA/
  $_ = '' if /CURLOPT_SSLVERSION/
  $_ = '' if /CURLOPT_TIMEOUT_MS/

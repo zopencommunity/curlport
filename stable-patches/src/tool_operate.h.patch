@@ -1,5 +1,5 @@
 diff --git a/src/tool_operate.h b/src/tool_operate.h
-index 7330f7b..6f1b4f0 100644
+index 9b36e3f..e775115 100644
 --- a/src/tool_operate.h
 +++ b/src/tool_operate.h
 @@ -29,6 +29,38 @@
@@ -49,12 +49,13 @@ index 7330f7b..6f1b4f0 100644
    struct ProgressData progressbar;
    struct OutStruct outs;
    struct OutStruct heads;
-@@ -69,7 +102,13 @@ struct per_transfer {
-   BIT(dltotal_added); /* if the total has been added from this */
-   BIT(ultotal_added);
+@@ -70,8 +103,14 @@ struct per_transfer {
+   uint32_t retry_sleep_default;
+   uint32_t retry_sleep;
    BIT(infdopen); /* TRUE if infd needs closing */
 +  BIT(use_fopen); /* TRUE if using fopen/fread instead of open/read */
 +  BIT(convert_ascii); /* TRUE if converting to ASCII on upload */
+   BIT(readtimedout); /* input wait reached --max-time */
    BIT(noprogress);
 +#ifdef __MVS__
 +  void *upload_encoding_ctx;   /* upload encoding conversion context */

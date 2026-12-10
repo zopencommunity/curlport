@@ -1,9 +1,9 @@
 diff --git a/tests/data/Makefile.am b/tests/data/Makefile.am
-index d066f2d..316a974 100644
+index dd9cc55..b6bc191 100644
 --- a/tests/data/Makefile.am
 +++ b/tests/data/Makefile.am
-@@ -2140,6 +2140,14 @@ TESTCASES = \
-   test3611 \
+@@ -2156,6 +2156,14 @@ TESTCASES = \
+   test3991 \
    test4000 \
    test4001 \
 +  test4002 \
@@ -16,4 +16,4 @@ index d066f2d..316a974 100644
 +  test4009 \
    test4039 \
    test4040 \
-   test4644 \
+   test4271 \

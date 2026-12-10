@@ -1,5 +1,5 @@
 diff --git a/src/tool_cb_wrt.c b/src/tool_cb_wrt.c
-index 2a17df0..340a158 100644
+index 7f07db0..9d3be65 100644
 --- a/src/tool_cb_wrt.c
 +++ b/src/tool_cb_wrt.c
 @@ -28,6 +28,14 @@
@@ -22,12 +22,12 @@ index 2a17df0..340a158 100644
    FILE *file = NULL;
    const char *fname = outs->filename;
 +  bool is_new = (access(fname, F_OK) != 0);
+   char *newfile = NULL;
    DEBUGASSERT(outs);
    DEBUGASSERT(config);
-   DEBUGASSERT(fname && *fname);
-@@ -150,6 +159,20 @@ bool tool_create_output_file(struct OutStruct *outs,
-           curlx_strerror(errno, errbuf, sizeof(errbuf)));
-     return FALSE;
+@@ -153,6 +162,20 @@ bool tool_create_output_file(struct OutStruct *outs,
+     outs->filename = newfile;
+     outs->alloc_filename = TRUE;
    }
 +#ifdef __MVS__
 +  if(config->local_ccsid) {
@@ -46,7 +46,7 @@ index 2a17df0..340a158 100644
    outs->regular_file = TRUE;
    outs->fopened = TRUE;
    outs->stream = file;
-@@ -349,6 +372,59 @@ size_t tool_write_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
+@@ -352,6 +375,59 @@ size_t tool_write_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
    if(!outs->stream && !tool_create_output_file(outs, per->config))
      return CURL_WRITEFUNC_ERROR;
  
@@ -106,7 +106,7 @@ index 2a17df0..340a158 100644
    if(is_tty && (outs->bytes < 2000) && !config->terminal_binary_ok) {
      /* binary output to terminal? */
      if(memchr(buffer, 0, bytes)) {
-@@ -381,6 +457,12 @@ size_t tool_write_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
+@@ -384,6 +460,12 @@ size_t tool_write_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
      /* we added this amount of data to the output */
      outs->bytes += bytes;
  

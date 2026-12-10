@@ -1,8 +1,8 @@
 diff --git a/src/tool_cb_rea.c b/src/tool_cb_rea.c
-index bf9bd15..17f6793 100644
+index b052fb0..8d22189 100644
 --- a/src/tool_cb_rea.c
 +++ b/src/tool_cb_rea.c
-@@ -124,15 +124,32 @@ size_t tool_read_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
+@@ -139,15 +139,32 @@ size_t tool_read_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
    else
  #endif /* _WIN32 */
    {
@@ -43,7 +43,7 @@ index bf9bd15..17f6793 100644
      }
    }
  
-@@ -145,6 +162,26 @@ size_t tool_read_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
+@@ -160,6 +177,26 @@ size_t tool_read_cb(char *buffer, size_t sz, size_t nmemb, void *userdata)
            delta);
      rc = (ssize_t)(per->uploadfilesize - per->uploadedsofar);
    }

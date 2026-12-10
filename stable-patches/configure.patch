@@ -1,8 +1,8 @@
 diff --git a/configure b/configure
-index 6ae6430..8e1ed32 100755
+index 346524c..b00a071 100755
 --- a/configure
 +++ b/configure
-@@ -9841,6 +9841,10 @@ aix[4-9]*)
+@@ -9838,6 +9838,10 @@ aix[4-9]*)
    lt_cv_deplibs_check_method=pass_all
    ;;
  
